@@ -1,36 +1,134 @@
-## Hi, I'm Bharat 👋
+<!-- ===================== HERO ===================== -->
+<div align="center">
 
-B.Tech CSE (Data Science) student at **Manipal University Jaipur** (2024–2028), focused on backend development with Java and Spring Boot.  
-I like building backend systems end to end — APIs, auth, caching, search, and event-driven pipelines.
+# Hi, I'm Bharat Sharma 👋
 
-### 🔧 Projects
+<!-- Edit the lines= part to change the typing text (separate lines with ;) -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Java+Backend+Developer+in+the+making;Spring+Boot+%C2%B7+MySQL+%C2%B7+Redis+%C2%B7+Kafka;CSE+(Data+Science)+%40+Manipal+University+Jaipur" alt="Typing intro" />
 
-**[Streamly](https://github.com/Bharat-10/streamly)** — Social media platform for photos, videos, reels and 24-hour stories  
-`Spring Boot` `Spring Security` `MySQL` `Elasticsearch` `AWS S3` `React`
-- 22-endpoint REST API with JWT auth and a 6-table MySQL schema
-- Media stored in a private S3 bucket and served through presigned URLs
-- Typo-tolerant user and post search with Elasticsearch fuzzy matching
+<!-- Social links -->
+<a href="https://www.linkedin.com/in/bharat-sharma-3ba159336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/Bharat_1021/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:bharatsharma1021@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-**[URL Shortener](https://github.com/Bharat-10/url-shortener)** — Link shortening service with analytics  
-`Spring Boot` `Spring Security` `MySQL` `Redis` `Kafka` `React`
-- Redis cache-aside on the redirect path, with TTL capped at link expiry
-- Click analytics decoupled from redirects through Kafka
-- Custom aliases, link expiry (HTTP 410), and QR code generation
+</div>
 
-### 🛠️ Tech Stack
+---
 
-- **Languages:** Java · Python · SQL · JavaScript · C
-- **Backend:** Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST APIs · JWT · Maven
-- **Data & Messaging:** MySQL · Redis · Apache Kafka · Elasticsearch
-- **Cloud & DevOps:** AWS S3 · Docker · Docker Compose
-- **Frontend:** React · Vite · TanStack Query · Tailwind CSS
-- **Tools:** Git · GitHub · Postman
+<!-- ===================== ABOUT ===================== -->
+## 🧑‍💻 About Me
 
-### 📚 Currently
+I'm a third-year B.Tech student in Computer Science & Engineering (Data Science) at **Manipal University Jaipur**, based in Jaipur, India. I enjoy the backend side of things: designing APIs and schemas, and figuring out what happens when lots of requests hit a system at once.
 
-- Working through DSA topic by topic (Striver's A2Z sheet) — [LeetCode](https://leetcode.com/u/Bharat_1021/)
-- Going deeper into system design and backend architecture
+Right now I'm going deep on **Spring Boot** and **Java multithreading**, and solving DSA problems daily.
 
-### 📫 Connect
+- 🎯 **Looking for:** Java Backend / SDE internships at product companies
+- 🌱 **Currently learning:** Spring Boot, Java concurrency, Microservices
+- 💡 **Interests:** Backend architecture, System design, Caching & messaging, Fitness
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/bharat-sharma-3ba159336/) or [email](mailto:bharatsharma1021@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/bharat-sharma-3ba159336/) · [LeetCode](https://leetcode.com/u/Bharat_1021/) · bharatsharma1021@gmail.com
+---
+
+<!-- ===================== TECH STACK ===================== -->
+## 🛠️ Tech Stack
+
+**Languages**<br/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**Backend**<br/>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
+**Databases, Search & Messaging**<br/>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Cloud & DevOps**<br/>
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Frontend**<br/>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**ML & Tools**<br/>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+<!-- Add JUnit 5 / Mockito badges here once the URL Shortener tests are pushed:
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
+-->
+
+---
+
+<!-- ===================== PROJECTS ===================== -->
+## 🚀 Featured Projects
+
+### 📸 [Streamly](https://github.com/Bharat-10/streamly): Full-Stack Social Media Platform
+Posts, reels, 24-hour stories, likes, comments, follows and search.
+- **22 REST endpoints** over a 6-table MySQL schema, secured with JWT (Spring Security)
+- Media stored in a private **AWS S3** bucket, served through **1-hour presigned URLs**
+- Typo-tolerant user and post search with **Elasticsearch** fuzzy matching
+- **React 19** frontend with TanStack Query infinite scroll and reel autoplay
+
+`Java` `Spring Boot` `MySQL` `Elasticsearch` `AWS S3` `React` `Docker`
+
+### 🔗 [URL Shortener](https://github.com/Bharat-10/url-shortener): Full-Stack Link Service
+Short links with custom aliases, expiry, QR codes and click analytics.
+- **Redis cache-aside** on the redirect path (30-min TTL, evicted on delete)
+- Click analytics moved off the redirect path with **Apache Kafka**
+- 7-character Base62 codes from SecureRandom (**62⁷ ≈ 3.5 trillion** combinations), with collisions handled by a unique constraint
+- JWT auth with **rotating refresh tokens** and reuse detection
+
+`Java` `Spring Boot` `MySQL` `Redis` `Kafka` `React` `Docker`
+
+<!-- Add a third project here once it has a clean public repo (same format as above) -->
+
+---
+
+<!-- ===================== STATS ===================== -->
+## 📊 GitHub Stats
+
+<div align="center">
+<!-- If any card shows a broken image, just delete that <img> line -->
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bharat-10&theme=github_dark" alt="GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bharat-10&theme=github_dark" alt="Top languages" />
+</div>
+
+<!-- Add a streak card once LeetHub has a few weeks of daily commits:
+<img src="https://streak-stats.demolab.com?user=Bharat-10&theme=github-dark-blue&hide_border=true" alt="Streak" />
+-->
+
+---
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+## 🏆 Certifications
+
+- 🎓 **Data Science Certification**, IIT Guwahati (May 2025 – Mar 2026): built an NLP review classifier on 15,000+ reviews (88–91% accuracy)
+
+---
+
+<!-- ===================== COLLABORATE ===================== -->
+## 🤝 Open to Collaborate On
+
+Backend projects · Open source · Hackathons
+
+<div align="center">
+
+**Thanks for visiting! Feel free to connect on [LinkedIn](https://www.linkedin.com/in/bharat-sharma-3ba159336/).**
+
+</div>
