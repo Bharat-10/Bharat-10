@@ -69,9 +69,11 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-<!-- Add JUnit 5 / Mockito badges here once the URL Shortener tests are pushed:
+**Testing & Performance**<br/>
 ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
--->
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
+![JaCoCo](https://img.shields.io/badge/JaCoCo-BC2E3C?style=flat-square)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
 ---
 
@@ -80,21 +82,23 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 
 ### 📸 [Streamly](https://github.com/Bharat-10/streamly): Full-Stack Social Media Platform
 Posts, reels, 24-hour stories, likes, comments, follows and search.
-- **22 REST endpoints** over a 6-table MySQL schema, secured with JWT (Spring Security)
-- Media stored in a private **AWS S3** bucket, served through **1-hour presigned URLs**
-- Typo-tolerant user and post search with **Elasticsearch** fuzzy matching
-- **React 19** frontend with TanStack Query infinite scroll and reel autoplay
+- Fixed **N+1 queries** in the home feed: **79 → 5 SQL queries per request**, p95 latency **879 → 265 ms (−70%)**, **3.3× throughput**
+- Typo-tolerant search with **Elasticsearch** fuzzy matching: right user found in **100% of 200 typo searches** (vs 5.5% for SQL `LIKE`), **43 ms p95**
+- **22 REST endpoints** over a 6-table MySQL schema, secured with JWT (Spring Security), with **35 JUnit 5 / Mockito tests** (89% coverage on core services)
+- Media in a private **AWS S3** bucket served through 1-hour presigned URLs; **React 19** frontend with infinite scroll and reel autoplay
+- 📊 [Benchmarks and how to reproduce them](https://github.com/Bharat-10/streamly/tree/main/backend/load-tests)
 
-`Java` `Spring Boot` `MySQL` `Elasticsearch` `AWS S3` `React` `Docker`
+`Java` `Spring Boot` `MySQL` `Elasticsearch` `AWS S3` `React` `Docker` `k6`
 
 ### 🔗 [URL Shortener](https://github.com/Bharat-10/url-shortener): Full-Stack Link Service
 Short links with custom aliases, expiry, QR codes and click analytics.
-- **Redis cache-aside** on the redirect path (30-min TTL, evicted on delete)
-- Click analytics moved off the redirect path with **Apache Kafka**
-- 7-character Base62 codes from SecureRandom (**62⁷ ≈ 3.5 trillion** combinations), with collisions handled by a unique constraint
-- JWT auth with **rotating refresh tokens** and reuse detection
+- **Redis cache-aside** on redirects: p95 **16.4 → 7.8 ms (−52%)**, **2.3× throughput**, ~99% fewer MySQL reads (99.98% hit rate)
+- Click analytics moved off the redirect path with **Apache Kafka**: **14.5× throughput** vs writing each click inside the request
+- 7-character Base62 codes (**62⁷ ≈ 3.5 trillion** combinations): **0 collisions in 1M generated codes**
+- JWT auth with **rotating refresh tokens** and reuse detection; **29 JUnit 5 / Mockito tests** (98% coverage on the core service)
+- 📊 [Benchmarks and how to reproduce them](https://github.com/Bharat-10/url-shortener/tree/main/backend/load-tests)
 
-`Java` `Spring Boot` `MySQL` `Redis` `Kafka` `React` `Docker`
+`Java` `Spring Boot` `MySQL` `Redis` `Kafka` `React` `Docker` `k6`
 
 <!-- Add a third project here once it has a clean public repo (same format as above) -->
 
