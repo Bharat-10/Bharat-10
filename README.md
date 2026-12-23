@@ -23,7 +23,7 @@ I'm a third-year B.Tech student in Computer Science & Engineering (Data Science)
 Right now I'm going deep on **Spring Boot** and **Java multithreading**, and solving DSA problems daily.
 
 - 🎯 **Looking for:** Java Backend / SDE internships at product companies
-- 🌱 **Currently learning:** Spring Boot, Java concurrency, Microservices
+- 🌱 **Currently learning:** Distributed systems, Microservices, AI agents with Spring AI
 - 💡 **Interests:** Backend architecture, System design, Caching & messaging, Fitness
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/bharat-sharma-3ba159336/) or [email](mailto:bharatsharma1021@gmail.com)
 
@@ -80,6 +80,17 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
 
+### 💳 [PayFlow](https://github.com/Bharat-10/payflow): Distributed Payment Gateway
+A Razorpay-style payment gateway split into 5 Spring Boot services, with a React dashboard.
+- **Idempotency keys**: 50 identical concurrent requests → exactly **1 payment**
+- **Transactional outbox → Kafka** and a **refund saga** with compensation; **100/100** refunds settled, double-entry ledger stays balanced
+- Found **InnoDB gap-lock contention** in the outbox: p95 **1,768 → 421 ms (−76%)**, **89 → 147 payments/s**
+- **HMAC-signed webhooks** with backoff and a dead-letter queue: **300/300 delivered** with 29% of attempts failing
+- Redis Lua rate limiting, circuit breaker, bank reconciliation; **42 JUnit 5 / Mockito tests**
+- 📊 [Benchmarks](https://github.com/Bharat-10/payflow/tree/main/backend/load-tests) · 📐 [Design notes](https://github.com/Bharat-10/payflow/blob/main/docs/DESIGN.md)
+
+`Java` `Spring Boot` `Kafka` `Redis` `MySQL` `React` `Docker` `k6`
+
 ### 📸 [Streamly](https://github.com/Bharat-10/streamly): Full-Stack Social Media Platform
 Posts, reels, 24-hour stories, likes, comments, follows and search.
 - Fixed **N+1 queries** in the home feed: **79 → 5 SQL queries per request**, p95 latency **879 → 265 ms (−70%)**, **3.3× throughput**
@@ -100,7 +111,6 @@ Short links with custom aliases, expiry, QR codes and click analytics.
 
 `Java` `Spring Boot` `MySQL` `Redis` `Kafka` `React` `Docker` `k6`
 
-<!-- Add a third project here once it has a clean public repo (same format as above) -->
 
 ---
 
