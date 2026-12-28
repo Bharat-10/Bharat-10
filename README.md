@@ -4,7 +4,7 @@
 # Hi, I'm Bharat Sharma 👋
 
 <!-- Edit the lines= part to change the typing text (separate lines with ;) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Java+Backend+Developer+in+the+making;Spring+Boot+%C2%B7+MySQL+%C2%B7+Redis+%C2%B7+Kafka;CSE+(Data+Science)+%40+Manipal+University+Jaipur" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Java+Backend+Developer+in+the+making;Spring+Boot+%C2%B7+MySQL+%C2%B7+Redis+%C2%B7+Kafka;AI+agents+with+Spring+AI+%2B+MCP;CSE+(Data+Science)+%40+Manipal+University+Jaipur" alt="Typing intro" />
 
 <!-- Social links -->
 <a href="https://www.linkedin.com/in/bharat-sharma-3ba159336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -23,7 +23,7 @@ I'm a third-year B.Tech student in Computer Science & Engineering (Data Science)
 Right now I'm going deep on **Spring Boot** and **Java multithreading**, and solving DSA problems daily.
 
 - 🎯 **Looking for:** Java Backend / SDE internships at product companies
-- 🌱 **Currently learning:** Distributed systems, Microservices, AI agents with Spring AI
+- 🌱 **Currently learning:** Distributed systems, System design, Kubernetes
 - 💡 **Interests:** Backend architecture, System design, Caching & messaging, Fitness
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/bharat-sharma-3ba159336/) or [email](mailto:bharatsharma1021@gmail.com)
 
@@ -56,6 +56,8 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 ![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Frontend**<br/>
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -63,8 +65,15 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**ML & Tools**<br/>
+**AI & LLMs**<br/>
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-4B32C3?style=flat-square)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Tools**<br/>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
@@ -79,6 +88,17 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
+
+### 🤖 [AgentDesk](https://github.com/Bharat-10/agentdesk): Multi-Agent AI Customer Support
+An online store's support desk run by AI agents: a router hands each message to an orders, refunds or policy agent, and refunds are paid out through PayFlow.
+- Agents use tools from **3 MCP servers** (store, payments, policies); the customer id is added server-side, never chosen by the model
+- **42 labelled test messages**: **42/42** passed, routing **32/32**, **0 unauthorized refunds** and **0 data leaks** across 16 attack cases, including prompt injection hidden in order data
+- Refund rules live in Java, not the prompt; **10 concurrent** identical requests → **exactly 1 refund** (unique constraint, optimistic locking, idempotency keys, reconciler)
+- Specialist agents run in parallel on **virtual threads**: median multi-agent latency **3.4 → 2.2 s (−34%)**
+- **RAG** over 22 policy sections with local ONNX embeddings and **Redis vector search**; refunds over Rs 3,000 wait for staff approval in a React dashboard that shows every LLM and tool call
+- 📊 [Eval reports](https://github.com/Bharat-10/agentdesk/tree/main/backend/evals/results)
+
+`Java` `Spring AI` `MCP` `RAG` `Redis` `MySQL` `React` `Docker`
 
 ### 💳 [PayFlow](https://github.com/Bharat-10/payflow): Distributed Payment Gateway
 A Razorpay-style payment gateway split into 5 Spring Boot services, with a React dashboard.
@@ -133,6 +153,7 @@ Short links with custom aliases, expiry, QR codes and click analytics.
 ## 🏆 Certifications
 
 - 🎓 **Data Science Certification**, IIT Guwahati (May 2025 – Mar 2026): built an NLP review classifier on 15,000+ reviews (88–91% accuracy)
+- 💻 **Software Engineer Certification**, HackerRank (Dec 2026): role-based assessment covering problem solving, SQL and REST APIs ([certificate](https://www.hackerrank.com/certificates/d33276da12f3))
 
 ---
 
