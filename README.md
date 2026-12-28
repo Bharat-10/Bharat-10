@@ -4,7 +4,7 @@
 # Hi, I'm Bharat Sharma 👋
 
 <!-- Edit the lines= part to change the typing text (separate lines with ;) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Java+Backend+Developer+in+the+making;Spring+Boot+%C2%B7+MySQL+%C2%B7+Redis+%C2%B7+Kafka;AI+agents+with+Spring+AI+%2B+MCP;CSE+(Data+Science)+%40+Manipal+University+Jaipur" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Software+Engineer+in+the+making;Spring+Boot+%C2%B7+MySQL+%C2%B7+Redis+%C2%B7+Kafka;AI+agents+with+Spring+AI+%2B+MCP;CSE+(Data+Science)+%40+Manipal+University+Jaipur" alt="Typing intro" />
 
 <!-- Social links -->
 <a href="https://www.linkedin.com/in/bharat-sharma-3ba159336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -18,13 +18,13 @@
 <!-- ===================== ABOUT ===================== -->
 ## 🧑‍💻 About Me
 
-I'm a third-year B.Tech student in Computer Science & Engineering (Data Science) at **Manipal University Jaipur**, based in Jaipur, India. I enjoy the backend side of things: designing APIs and schemas, and figuring out what happens when lots of requests hit a system at once.
+I'm a third-year B.Tech student in Computer Science & Engineering (Data Science) at **Manipal University Jaipur**, based in Jaipur, India. I like building software end to end: designing APIs and schemas, building the UI on top, and figuring out what happens when lots of requests hit a system at once.
 
 Right now I'm going deep on **Spring Boot** and **Java multithreading**, and solving DSA problems daily.
 
-- 🎯 **Looking for:** Java Backend / SDE internships at product companies
+- 🎯 **Looking for:** SDE internships at product companies
 - 🌱 **Currently learning:** Distributed systems, System design, Kubernetes
-- 💡 **Interests:** Backend architecture, System design, Caching & messaging, Fitness
+- 💡 **Interests:** Software architecture, System design, Caching & messaging, Fitness
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/bharat-sharma-3ba159336/) or [email](mailto:bharatsharma1021@gmail.com)
 
 ---
@@ -41,7 +41,7 @@ Right now I'm going deep on **Spring Boot** and **Java multithreading**, and sol
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
-**Backend**<br/>
+**Frameworks & APIs**<br/>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-5A5A5A?style=flat-square)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
@@ -189,7 +189,7 @@ Short links with custom aliases, expiry, QR codes and click analytics.
 <!-- ===================== COLLABORATE ===================== -->
 ## 🤝 Open to Collaborate On
 
-Backend projects · Open source · Hackathons
+Software projects · Open source · Hackathons
 
 <div align="center">
 
